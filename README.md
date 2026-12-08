@@ -41,6 +41,22 @@ Choose the command for your agent.
 | Gemini CLI | `gemini extensions install https://github.com/Taruvi-ai/taruvibase-plugin` |
 | Kiro | Powers → **Add Custom Power** → **Import power from GitHub** → repository URL |
 
+### Choosing an install scope (Claude Code)
+
+| Scope | Who gets the plugin | Saved in |
+|---|---|---|
+| `user` (default) | You, in every project | `~/.claude/settings.json` |
+| `project` | Everyone working in this repository | `.claude/settings.json` |
+| `local` | Only you, in this repository | `.claude/settings.local.json` |
+
+To pick a scope interactively, run `/plugin` and select **taruvibase**. From your
+terminal, pass `--scope` to both commands:
+
+```bash
+claude plugin marketplace add Taruvi-ai/taruvibase-plugin --scope project
+claude plugin install taruvibase@taruvibase --scope project
+```
+
 > [!NOTE]
 > If you previously added the TaruviBase MCP server by hand, remove it after
 > installing the plugin so your agent doesn't load the same tools twice.
