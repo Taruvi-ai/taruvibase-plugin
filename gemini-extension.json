@@ -1,10 +1,10 @@
 {
-  "name": "taruvi",
+  "name": "taruvibase",
   "description": "TaruviBase skills and MCP access for building TaruviBase apps: datatables, access policies, functions, storage, secrets, and analytics.",
   "version": "0.4.1",
-  "contextFileName": "TARUVI.md",
+  "contextFileName": "TARUVIBASE.md",
   "mcpServers": {
-    "taruvi": {
+    "taruvibase": {
       "httpUrl": "https://mcp.taruvibase.com/mcp"
     }
   }

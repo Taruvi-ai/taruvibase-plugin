@@ -1,7 +1,7 @@
 // Strict SKILL.md frontmatter parser shared by the portable and vendor gates.
 //
 // This is deliberately stricter than a lenient key/value split: a generated
-// value such as `description: Configure Taruvi for Codex: app .env ...` is a
+// value such as `description: Configure TaruviBase for Codex: app .env ...` is a
 // YAML error ("mapping values are not allowed here"), but a naive
 // `key: rest-of-line` regex accepts it happily. Every real YAML loader rejects
 // it, so the gate has to reject it too.

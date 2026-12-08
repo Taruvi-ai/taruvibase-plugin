@@ -1,51 +1,90 @@
+<div align="center">
+
+<img src="assets/icon.png" alt="TaruviBase logo" width="128" height="128">
+
 # TaruviBase Agent Plugin
 
-Official TaruviBase plugin for Claude Code, Cursor, Codex, GitHub Copilot, Gemini
-CLI, Kiro, and other AI coding agents. It gives your agent:
+**The official TaruviBase plugin for AI coding agents.**
 
-- the TaruviBase MCP server (`https://mcp.taruvibase.com/mcp`) to manage your app's
-  tables, records, functions, policies, storage, secrets, and queries
-- `taruvi-app-developer` for backend work
-- `taruvi-setup` to connect a project and write its `.env`
+Claude Code · Cursor · Codex · GitHub Copilot · Gemini CLI · Kiro · VS Code
 
-## Getting started
+[![Validate plugin](https://github.com/Taruvi-ai/taruvibase-plugin/actions/workflows/validate.yml/badge.svg)](https://github.com/Taruvi-ai/taruvibase-plugin/actions/workflows/validate.yml)
+[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 
-Install the plugin for your agent. The first time your agent uses a TaruviBase
-tool, it opens your browser so you can sign in and approve the sites and apps it
-may use. There is no API key to paste into MCP config.
+[Installation](#installation) · [Quick start](#quick-start) · [Development](#development)
+
+</div>
+
+---
+
+## Overview
+
+This plugin connects your coding agent to TaruviBase, so it can build and manage
+your app's backend directly from your editor or terminal.
+
+| Component | Description |
+|---|---|
+| **MCP server** | `https://mcp.taruvibase.com/mcp`: manage tables, records, functions, policies, storage, secrets, and queries |
+| **`taruvi-app-developer`** | Skill for backend development on TaruviBase |
+| **`taruvibase-setup`** | Skill that connects a project and writes its `.env` |
+
+## Installation
+
+Choose the command for your agent.
 
 | Agent | Install |
 |---|---|
 | Any supported agent | `npx plugins add Taruvi-ai/taruvibase-plugin` |
-| Claude Code | `/plugin marketplace add Taruvi-ai/taruvibase-plugin`, then `/plugin install taruvi@taruvi` |
+| Claude Code | `/plugin marketplace add Taruvi-ai/taruvibase-plugin`, then `/plugin install taruvibase@taruvibase` |
 | Codex | `codex plugin marketplace add Taruvi-ai/taruvibase-plugin`, then install from the Plugins Directory |
 | GitHub Copilot CLI | `copilot plugin install Taruvi-ai/taruvibase-plugin` |
 | Gemini CLI | `gemini extensions install https://github.com/Taruvi-ai/taruvibase-plugin` |
 | Kiro | Powers → **Add Custom Power** → **Import power from GitHub** → repository URL |
 
-Then ask your agent:
+> [!NOTE]
+> If you previously added the TaruviBase MCP server by hand, remove it after
+> installing the plugin so your agent doesn't load the same tools twice.
+
+## Quick start
+
+Ask your agent:
 
 ```text
-setup taruvi
+setup taruvibase
 ```
 
-It confirms the MCP connection and writes your app's `.env` from the values on the
-app's **Settings → Connect** page in TaruviBase Console.
+The agent will:
 
-Starting a new web app? You can clone the
+1. **Confirm the MCP connection.** On first use, your browser opens so you can
+   sign in and approve the sites and apps the agent may use. There is no API key
+   to paste into MCP config.
+2. **Select your site and app** from that connection.
+3. **Write your app's `.env`** with the site URL and app slug.
+
+Server-side code also needs an API key. Generate one in TaruviBase Console under
+your app's **Settings → Connect** page.
+
+### Starting a new web app
+
+You can begin with the
 [TaruviBase Refine starter template](https://github.com/Taruvi-ai/refine-starter-template)
-(Refine v5 + React + MUI, providers pre-wired), or use any framework you like.
-
-If you already added the TaruviBase MCP server by hand, remove it after installing
-the plugin so your agent doesn't load the same tools twice.
+(Refine v5, React, and MUI with providers pre-wired), or use any framework you
+like.
 
 ## Repository structure
 
-See [AGENTS.md](AGENTS.md). In short: `skills/` is shared by every agent, and
-each agent has a thin manifest that points at it and at the shared MCP server.
+`skills/` is shared by every agent. Each agent has a thin manifest that points to
+those skills and to the shared MCP server. See [AGENTS.md](AGENTS.md) for the
+full layout and editing rules.
 
-## Develop
+## Development
+
+Validate every manifest and skill:
 
 ```bash
 npm test
 ```
+
+## License
+
+Released under the [MIT License](LICENSE).

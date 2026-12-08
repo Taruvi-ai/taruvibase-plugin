@@ -267,9 +267,9 @@ function validateVendorAdapters() {
   const rootMcp = readJson("mcp.json");
   if (!rootManifest || !rootMcp) return;
 
-  const expectedUrl = rootMcp.mcpServers?.taruvi?.url;
+  const expectedUrl = rootMcp.mcpServers?.taruvibase?.url;
   if (!expectedUrl) {
-    fail("mcp.json must declare the taruvi server.");
+    fail("mcp.json must declare the taruvibase server.");
     return;
   }
 

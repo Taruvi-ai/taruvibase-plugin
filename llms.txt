@@ -16,9 +16,9 @@ read [AGENTS.md](AGENTS.md).
 
 ## Skills
 
-### taruvi-setup
+### taruvibase-setup
 
-[skills/taruvi-setup/SKILL.md](skills/taruvi-setup/SKILL.md) — "setup taruvi":
+[skills/taruvibase-setup/SKILL.md](skills/taruvibase-setup/SKILL.md) — "setup taruvibase":
 confirm the MCP connection and write the app's `.env`.
 
 ### taruvi-app-developer

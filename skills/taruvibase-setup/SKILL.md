@@ -1,18 +1,18 @@
 ---
-name: "taruvi-setup"
-description: "Start or connect a project on TaruviBase: optionally suggest the TaruviBase Refine starter template for a new frontend, confirm the Taruvi MCP connection, and write the app's .env with the site URL and app slug taken from the MCP connection (TARUVI_SITE_URL, TARUVI_APP_SLUG; TARUVI_API_KEY only for server-side code). Triggers: \"setup taruvi\", \"connect taruvi\", \"configure taruvi\", building a new app or frontend on Taruvi/TaruviBase, using Taruvi as the backend for a new project, missing Taruvi tools, missing or wrong TARUVI_* values."
+name: "taruvibase-setup"
+description: "Start or connect a project on TaruviBase: optionally suggest the TaruviBase Refine starter template for a new frontend, confirm the TaruviBase MCP connection, and write the app's .env with the site URL and app slug taken from the MCP connection (TARUVI_SITE_URL, TARUVI_APP_SLUG; TARUVI_API_KEY only for server-side code). Triggers: \"setup taruvibase\", \"connect taruvibase\", \"configure taruvibase\", building a new app or frontend on TaruviBase, using TaruviBase as the backend for a new project, missing TaruviBase tools, missing or wrong TARUVI_* values."
 ---
 
-# Taruvi Setup
+# TaruviBase Setup
 
-Use this flow whenever the user asks to set up, connect, or configure Taruvi, or
+Use this flow whenever the user asks to set up, connect, or configure TaruviBase, or
 starts building a new app on TaruviBase.
 
 Setup has two separate parts:
 
-1. **Agent connection** — the Taruvi MCP server (`https://mcp.taruvibase.com/mcp`)
+1. **Agent connection** — the TaruviBase MCP server (`https://mcp.taruvibase.com/mcp`)
    ships with this plugin. The user signs in through the browser the first
-   time a Taruvi tool runs and chooses which sites and apps the agent may use.
+   time a TaruviBase tool runs and chooses which sites and apps the agent may use.
    No API key or MCP config file is needed for the agent.
 2. **App runtime config** — `.env`, read by the user's application code.
 
@@ -23,7 +23,7 @@ Do not treat one as a replacement for the other.
 When the user wants to build an app on TaruviBase and there's no frontend
 project yet (no `package.json` or app code in the working directory), mention
 once that they can start from the TaruviBase Refine starter template. It's
-Refine v5 + React + TypeScript + MUI with every Taruvi provider already wired:
+Refine v5 + React + TypeScript + MUI with every TaruviBase provider already wired:
 
 ```bash
 git clone https://github.com/Taruvi-ai/refine-starter-template.git my-app
@@ -33,20 +33,20 @@ cd my-app && npm install
 Offer it as one option and let the user choose; don't clone it unless they agree.
 Skip the suggestion when they already have a project, have named a framework
 (Next.js, Vue, React Native, plain React, …), or only want backend work. In
-those cases integrate Taruvi into their stack, following its existing structure.
+those cases integrate TaruviBase into their stack, following its existing structure.
 
 When using the template with this plugin, write `.env` as described below and
-skip the template's `.mcp.json`. The plugin already provides the Taruvi MCP
+skip the template's `.mcp.json`. The plugin already provides the TaruviBase MCP
 connection, and an API-key `.mcp.json` would load the same tools twice.
 
 ## 1. Confirm the MCP connection
 
-Call a read-only Taruvi tool that lists the sites this connection covers.
+Call a read-only TaruviBase tool that lists the sites this connection covers.
 
 - If it prompts for sign-in, tell the user to finish the browser sign-in and
   approve the site and app they want to work on.
-- If no Taruvi tools are available, the plugin is not enabled in this session.
-  Tell the user to enable the Taruvi plugin in their agent's plugin settings
+- If no TaruviBase tools are available, the plugin is not enabled in this session.
+  Tell the user to enable the TaruviBase plugin in their agent's plugin settings
   and reload plugins (for example `/reload-plugins` in Claude Code).
 
 Do not hand-write MCP config files with API keys. The plugin's OAuth
@@ -74,14 +74,14 @@ Derive the values:
 - `TARUVI_APP_SLUG` = the app's **slug** (not its display name).
 
 If the site or app the user wants isn't in the lists, the connection wasn't
-approved for it. Ask the user to reconnect the Taruvi server and approve that
+approved for it. Ask the user to reconnect the TaruviBase server and approve that
 site and app; don't fall back to guessed values.
 
 ### API key: only for server-side code
 
 The MCP connection can't create API keys, and the browser app doesn't need one;
 the frontend client needs only the site URL and app slug. Ask for
-`TARUVI_API_KEY` only when the project has server-side code that calls Taruvi
+`TARUVI_API_KEY` only when the project has server-side code that calls TaruviBase
 (a backend, SSR routes, scripts, or CI jobs). Then tell the user to open
 Console -> org -> site -> app -> **Settings -> Connect**, click
 **Generate API Key**, and paste just the key. A value of `<your-api-key>` means
@@ -113,7 +113,7 @@ reads env values at startup; hot reload is not enough.
 
 ## Safety Rules
 
-- Never commit real Taruvi credentials.
+- Never commit real TaruviBase credentials.
 - Never write secrets into example/template files; use placeholders there.
-- Never query or mutate Taruvi until the MCP connection is confirmed to point
+- Never query or mutate TaruviBase until the MCP connection is confirmed to point
   at the intended site and app.

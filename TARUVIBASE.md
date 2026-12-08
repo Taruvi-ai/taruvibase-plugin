@@ -7,7 +7,7 @@ sites and apps the agent may use.
 
 ## Which skill to use
 
-- `taruvi-setup` — "setup taruvi" or starting a new app: optionally suggest the starter
+- `taruvibase-setup` — "setup taruvibase" or starting a new app: optionally suggest the starter
   template, confirm the MCP connection, and write the app's `.env` from the
   site and app the MCP connection covers.
 - `taruvi-app-developer` — backend work: datatables, access policies, roles, users,

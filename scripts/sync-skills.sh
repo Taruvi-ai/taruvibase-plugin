@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
-# Copy the Taruvi skills from their source of truth, Taruvi-ai/taruvi-skills,
-# into skills/. Skills owned by this plugin (taruvi-setup) are left alone.
+# Copy the TaruviBase skills from their source of truth, Taruvi-ai/taruvi-skills,
+# into skills/. Skills owned by this plugin (taruvibase-setup) are left alone.
 set -euo pipefail
 
 REF="${1:-main}"

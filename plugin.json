@@ -1,17 +1,16 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
-  "name": "taruvi",
+  "name": "taruvibase",
   "version": "0.4.1",
   "description": "TaruviBase skills and MCP access for building TaruviBase apps: datatables, access policies, functions, storage, secrets, and analytics.",
   "author": {
-    "name": "Taruvi",
+    "name": "TaruviBase",
     "url": "https://taruvibase.com"
   },
   "homepage": "https://taruvibase.com",
   "repository": "https://github.com/Taruvi-ai/taruvibase-plugin",
   "license": "MIT",
   "keywords": [
-    "taruvi",
     "taruvibase",
     "backend",
     "database",
@@ -25,7 +24,7 @@
         "displayName": "TaruviBase",
         "shortDescription": "TaruviBase skills and MCP tools for Codex",
         "longDescription": "Official TaruviBase plugin. Includes skills for TaruviBase backend development and connecting a project to a TaruviBase app, plus the TaruviBase MCP server for managing your app directly from the agent.",
-        "developerName": "Taruvi",
+        "developerName": "TaruviBase",
         "category": "Coding",
         "capabilities": [
           "Read",

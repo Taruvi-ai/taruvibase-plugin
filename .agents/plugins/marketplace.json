@@ -1,8 +1,8 @@
 {
-  "name": "taruvi",
+  "name": "taruvibase",
   "plugins": [
     {
-      "name": "taruvi",
+      "name": "taruvibase",
       "source": {
         "source": "local",
         "path": "./"
