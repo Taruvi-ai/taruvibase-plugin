@@ -11,7 +11,7 @@ It follows the shared multi-vendor layout used by
   - `taruvi-app-developer` is synced from its
     source of truth, [Taruvi-ai/taruvi-skills](https://github.com/Taruvi-ai/taruvi-skills).
     `skills/.taruvi-skills-commit` records the synced commit.
-  - `taruvi-setup` is owned by this repo.
+  - `taruvibase-setup` is owned by this repo.
 - `plugin.json` + `mcp.json` — portable [Agent Plugins 1.0](https://agent-plugins.org)
   package. Kiro powers and Codex read these. `extensions.com.openai` holds Codex
   presentation fields.
@@ -20,7 +20,7 @@ It follows the shared multi-vendor layout used by
 - `.github/plugin/plugin.json` — GitHub Copilot.
 - `.plugin/plugin.json` — vendor-neutral [Open Plugin](https://open-plugins.com/) (VS Code).
 - `.agents/plugins/marketplace.json` — Codex marketplace entry.
-- `gemini-extension.json` + `TARUVI.md` — Gemini CLI extension.
+- `gemini-extension.json` + `TARUVIBASE.md` — Gemini CLI extension.
 - `agents/<vendor>/` — vendor-specific MCP config files.
 
 Every MCP config points at the same OAuth server, `https://mcp.taruvibase.com/mcp`,
@@ -41,7 +41,7 @@ npx claude plugin validate .claude-plugin/plugin.json
   here. Change it in `Taruvi-ai/taruvi-skills`, then run
   `bash scripts/sync-skills.sh` (or the **Sync skills** workflow, which also runs
   daily and opens a PR).
-- Keep the plugin name `taruvi` and the version identical in every manifest;
+- Keep the plugin name `taruvibase` and the version identical in every manifest;
   `npm test` fails when they drift.
 - Never add API keys, tenant URLs, or other secrets to any manifest or MCP config.
 - When changing descriptions or keywords, update every `plugin.json` together.

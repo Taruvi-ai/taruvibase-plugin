@@ -1,9 +1,9 @@
 {
-  "name": "taruvi",
+  "name": "taruvibase",
   "version": "0.4.1",
   "description": "TaruviBase skills and MCP access for building TaruviBase apps: datatables, access policies, functions, storage, secrets, and analytics.",
   "author": {
-    "name": "Taruvi",
+    "name": "TaruviBase",
     "url": "https://taruvibase.com"
   },
   "homepage": "https://taruvibase.com",
@@ -11,7 +11,6 @@
   "license": "MIT",
   "icon": "./assets/icon.png",
   "keywords": [
-    "taruvi",
     "taruvibase",
     "backend",
     "database",
