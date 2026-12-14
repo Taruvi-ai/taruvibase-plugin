@@ -39,8 +39,8 @@ npx claude plugin validate .claude-plugin/plugin.json
 - Keep `skills/` as real files. Do not replace it with a symlink or submodule.
 - Do not edit `skills/taruvi-app-developer`
   here. Change it in `Taruvi-ai/taruvi-skills`, then run
-  `bash scripts/sync-skills.sh` (or the **Sync skills** workflow, which also runs
-  daily and opens a PR).
+  `bash scripts/sync-skills.sh` (or the **Sync skills** workflow, which runs when
+  `taruvi-skills` publishes a release, or by hand, and opens a PR).
 - Keep the plugin name `taruvibase` and the version identical in every manifest;
   `npm test` fails when they drift.
 - Never add API keys, tenant URLs, or other secrets to any manifest or MCP config.
