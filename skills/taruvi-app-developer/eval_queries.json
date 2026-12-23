@@ -13,7 +13,7 @@
   { "query": "drop the legacy_orders_archive table and all its FKs — give me a destructive-op plan first", "should_trigger": true },
   { "query": "wire up dataProvider, storageDataProvider, appDataProvider, userDataProvider into <Refine> in App.tsx", "should_trigger": false },
   { "query": "I'm getting a 401 right after login from useGetIdentity, looks like the token isn't being attached to subsequent requests", "should_trigger": false },
-  { "query": "build a backend-driven list page for employees with useDataGrid, server-side search, and filter chips for department and status", "should_trigger": false },
+  { "query": "build a backend-driven list page for employees with a data table, server-side search, and filter chips for department and status", "should_trigger": false },
   { "query": "write a fibonacci function in Python", "should_trigger": false },
   { "query": "how do I configure nginx as a reverse proxy", "should_trigger": false },
   { "query": "set up Redux state management in my React app", "should_trigger": false }

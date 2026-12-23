@@ -18,7 +18,7 @@ This app is built on **Taruvi** (a Django multi-tenant BaaS). Agents working in 
 
 ## Stack
 
-- **Frontend**: Refine v<X> + React + <Vite | CRA | Next.js> + <Ant Design | shadcn | Tailwind>
+- **Frontend**: Refine v<X> + React + <Vite | CRA | Next.js> + <UI library>
 - **Backend**: Taruvi platform (hosted at `<tenant>.taruvi.cloud`)
 - **Node**: `>=20`
 - **Package manager**: <npm | pnpm | yarn>
