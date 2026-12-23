@@ -84,7 +84,7 @@ your app's **Settings → Connect** page.
 
 You can begin with the
 [TaruviBase Refine starter template](https://github.com/Taruvi-ai/refine-starter-template)
-(Refine v5, React, and MUI with providers pre-wired), or use any framework you
+(Refine v5 and React with providers pre-wired), or use any framework you
 like.
 
 ## Repository structure

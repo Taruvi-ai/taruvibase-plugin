@@ -23,7 +23,7 @@ Do not treat one as a replacement for the other.
 When the user wants to build an app on TaruviBase and there's no frontend
 project yet (no `package.json` or app code in the working directory), mention
 once that they can start from the TaruviBase Refine starter template. It's
-Refine v5 + React + TypeScript + MUI with every TaruviBase provider already wired:
+Refine v5 + React + TypeScript with every TaruviBase provider already wired:
 
 ```bash
 git clone https://github.com/Taruvi-ai/refine-starter-template.git my-app
