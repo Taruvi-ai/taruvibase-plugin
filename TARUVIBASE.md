@@ -21,7 +21,7 @@ TaruviBase calls from memory.
 If the user wants to build an app on TaruviBase and has no frontend project or chosen
 stack yet, mention once that they can start from the
 [TaruviBase Refine starter template](https://github.com/Taruvi-ai/refine-starter-template)
-(Refine v5 + React + MUI, providers pre-wired). It's optional; integrate into the
+(Refine v5 + React, providers pre-wired). It's optional; integrate into the
 user's existing project or preferred framework otherwise. With this extension
 installed, skip the template's `.mcp.json`.
 
