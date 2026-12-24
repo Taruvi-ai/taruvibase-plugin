@@ -28,6 +28,15 @@ your app's backend directly from your editor or terminal.
 | **`taruvi-app-developer`** | Skill for backend development on TaruviBase |
 | **`taruvibase-setup`** | Skill that connects a project and writes its `.env` |
 
+
+
+## Before you start
+You need a TaruviBase account. The free plan needs no credit card.
+
+	
+[Create a free account](https://console.taruvi.cloud/signup?plan_id=free&utm_source=github&utm_medium=readme&utm_campaign=plugin)
+
+
 ## Installation
 
 Choose the command for your agent.
